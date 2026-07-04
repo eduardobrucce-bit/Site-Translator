@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "97W9zWQ1hzSdOXuTVfnNE"
+uri = "file://artifacts/redline-alarm/public/hero-product.png"
+type = "image"
+title = "car alarm remote"
+
+[[generated]]
+id = "yGOS8uBr9jde7_XkEpCgL"
+uri = "file://artifacts/redline-alarm/public/dashboard.png"
+type = "image"
+title = "car dashboard install"
+
+[[generated]]
+id = "WNy9FtbVRjjiiL5UE23og"
+uri = "file://artifacts/redline-alarm/public/craftsmanship.png"
+type = "image"
+title = "craftsmanship electronics"
