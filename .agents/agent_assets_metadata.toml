@@ -18,3 +18,39 @@ id = "WNy9FtbVRjjiiL5UE23og"
 uri = "file://artifacts/redline-alarm/public/craftsmanship.png"
 type = "image"
 title = "craftsmanship electronics"
+
+[[generated]]
+id = "AcmElqPuQdW-fY-LE8G4g"
+uri = "file://artifacts/redline-alarm/public/car-green.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "cnlXgep8EqD7-vLxXoKU0"
+uri = "file://artifacts/redline-alarm/public/car-white.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "F9f-0L_Jb2XQT6_7UG-F7"
+uri = "file://artifacts/redline-alarm/public/car-red.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "CNkSdbepr5ceVJ7Hy1Ha6"
+uri = "file://artifacts/redline-alarm/public/car-orange.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "P72pCzo7QpF0WrTuZEpkd"
+uri = "file://artifacts/redline-alarm/public/desk-lifestyle-green.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "hRMLwGYECT4DSVJ2PfH92"
+uri = "file://artifacts/redline-alarm/public/desk-lifestyle-white.png"
+type = "image"
+title = "generated_image"
